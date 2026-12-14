@@ -1,0 +1,4 @@
+interface:
+  display_name: "城市弧度宣传片"
+  short_description: "输入一座城市的名字，制作带有本地故事和圆弧转场的三十九秒纯宣传片"
+  default_prompt: "用 $city-arc 为西安制作一支纯宣传片。"
